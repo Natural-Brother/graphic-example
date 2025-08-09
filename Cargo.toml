@@ -5,3 +5,5 @@ edition = "2024"
 
 [dependencies]
 glium = "*"
+glutin = "0.32.3"
+image = "*"
